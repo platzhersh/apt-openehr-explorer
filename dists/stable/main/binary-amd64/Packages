@@ -68,6 +68,23 @@ Description: Cross-platform desktop browser for openEHR CDR instances
 
 Package: open-ehr-explorer
 Architecture: amd64
+Version: 0.12.0
+Priority: optional
+Maintainer: Christian Glatthard, openEHR Explorer Contributors
+Installed-Size: 32092
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/o/open-ehr-explorer/openEHR.Explorer_0.12.0_amd64.deb
+Size: 9825708
+MD5sum: 565465734ac3a7528fcf62f2cf86a23c
+SHA1: a2f984bd4233e2fb4f44dafb869af761cdfffc5c
+SHA256: 4eb68419755733a0b271d45e4a192a26fb2d5ea17bacd6ece3a0da01063d6c10
+SHA512: 457627924d36988e38f7b7a9d1db85e2fd5763f6cf23eb29a07b3c3d243b2eadfc544aa740f2f83396c46ab982f9fc2d2803e22872cabb210d33796b19c72076
+Homepage: https://openehr-explorer.dev/
+Description: Cross-platform desktop browser for openEHR CDR instances
+ (none)
+
+Package: open-ehr-explorer
+Architecture: amd64
 Version: 0.5.2
 Priority: optional
 Maintainer: openEHR Explorer Contributors
